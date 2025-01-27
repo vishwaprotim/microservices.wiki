@@ -1,4 +1,6 @@
+Follow the steps below to install and run postgreSQl with Docker. Once running, to connect with postgres you can use psql or any DB client (DBreaver or [DbVisualizer](https://www.dbvis.com/download/))
 
+## Steps
 1. Pull the latest postgres image from docker hub:
 ```bash
 docker pull postgres
