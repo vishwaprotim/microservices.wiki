@@ -1,4 +1,3 @@
-## Postgresql DB - Steps to Install via Docker
 
 1. Pull the latest postgres image from docker hub:
 ```bash
